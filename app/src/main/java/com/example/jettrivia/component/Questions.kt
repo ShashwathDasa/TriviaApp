@@ -113,7 +113,7 @@ fun QuestionDisplay(
             horizontalAlignment = Alignment.Start
         ) {
             if (questionIndex.value >= 3) ShowProgress(score = questionIndex.value)
-            QuestionTracker(questionIndex.value)
+            QuestionTracker(questionIndex.value, viewModel.getTotalQuestionCount())
             DrawDottedLine(pathEffect)
 
             Column {
